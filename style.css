@@ -1,0 +1,38 @@
+body{
+    background-image:url(Design\ sem\ nome.svg);
+}
+
+#geral{
+    background-color: black;
+    border-radius: 10px;
+    justify-content: center;
+    margin: auto;;
+    margin-top: 50px;;
+    width: 500px;
+    height: 120px;
+    
+}
+
+h1{
+    color: rgb(255, 255, 255);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30pt;
+    text-align: center;
+}
+
+#c1{background-color: red;}
+#c2{background-color: rgb(214, 214, 3);}
+#c3{background-color: green;}
+
+#escolha{margin-left: 130px;
+margin-top: 40px;}
+#result{
+    color: aliceblue;
+    margin-left: 180px;
+    font-size: 40pt;
+    margin-top: 600px;
+    text-shadow: 0 0 5px #ffffff,
+    0 0 10px #ffffff,
+    0 0 20px #ffffff,
+    0 0 40px #ffffff;
+}
